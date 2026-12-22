@@ -1,4 +1,4 @@
-![Data scientist](banner.svg)
+![Data scientist](galton.svg)
 
 ## Hola 👋
 
